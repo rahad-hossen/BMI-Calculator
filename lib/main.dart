@@ -1,3 +1,4 @@
+import 'package:bmi_calculator/Spalash_screen.dart';
 import 'package:bmi_calculator/bmi_calculate_page.dart';
 import 'package:flutter/material.dart';
 
@@ -19,7 +20,7 @@ class MyApp extends StatelessWidget {
 
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: const MyHomePage(title: 'Calculate your BMI'),
+      home: spalash(),
     );
   }
 }
